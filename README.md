@@ -4,4 +4,4 @@ This is an e-commerce platform in progress. I'll be using React for the frontend
 
 ## License
 
-This project is licensed under the MIT License. It is based on [E-Commerce Store](https://github.com/burakorkmez/mern-ecommerce), which is also licensed under the MIT License.
+This project is licensed under the MIT License. It is based on [E-Commerce Store](https://github.com/Sharp1001/MERN_Ecommerce), which is also licensed under the MIT License.
